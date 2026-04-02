@@ -29,7 +29,9 @@ npm run dev
 
 ## 📸 Preview
 
-(Add screenshots here)
+<img width="1917" height="757" alt="image" src="https://github.com/user-attachments/assets/0e547ac3-e388-4eac-9b88-8d073823cd4a" />
+<img width="1917" height="752" alt="image" src="https://github.com/user-attachments/assets/df9e2eb6-7a5b-4ea6-b9e9-e604d1ad17a2" />
+
 
 ## 🌟 Highlights
 
